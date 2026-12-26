@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="王锦翔 (wangdada8208) — AI Native Builder">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="999" height="319" rx="14" />
+    </clipPath>
+    <pattern id="swiss-grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(244,240,231,0.072)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse { animation: pulseDot 2.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Canvas + Swiss Paper Grid -->
+  <g clip-path="url(#hero-clip)">
+    <rect x="0" y="0" width="1000" height="320" fill="#131210" />
+    <rect x="0" y="0" width="1000" height="320" fill="url(#swiss-grid-dark)" />
+
+    <!-- Top-Right Orbital Emblem (signature motif from wangdada8208.xyz) -->
+    <g>
+      <circle cx="878" cy="84" r="168" fill="none" stroke="rgba(244,240,231,0.18)" stroke-width="1" />
+      <circle cx="878" cy="84" r="114" fill="none" stroke="#ff5a24" stroke-width="11" />
+      <text x="878" y="130" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', Georgia, serif" font-size="136" font-weight="600" fill="#6b8fff">王</text>
+    </g>
+
+    <!-- Top Brand Row -->
+    <g transform="translate(46, 34)">
+      <g transform="rotate(-7, 15, 15)">
+        <rect x="0" y="0" width="30" height="30" rx="3" fill="#ff5a24" />
+        <text x="15" y="21" text-anchor="middle" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', Georgia, serif" font-size="16" font-weight="700" fill="#fffdf8">王</text>
+      </g>
+      <text x="44" y="20" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" font-weight="800" letter-spacing="2.2" fill="#f4f0e7">WANG / DADA</text>
+      <text x="174" y="20" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#979185">· @wangdada8208</text>
+    </g>
+
+    <!-- Live Status Pill (clear of orbital ring) -->
+    <g transform="translate(432, 35)">
+      <rect x="0" y="0" width="248" height="28" rx="14" fill="#1e1d19" stroke="#35312a" stroke-width="1" />
+      <circle cx="17" cy="14" r="4" fill="#2ec47b" class="pulse" />
+      <text x="29" y="18" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1" fill="#d2cbbd">BUILDING IN PUBLIC · KAIFENG</text>
+    </g>
+
+    <!-- Editorial Serif Headline -->
+    <text x="46" y="130" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', Georgia, serif" font-size="38" font-weight="700" letter-spacing="1" fill="#f4f0e7">把复杂的问题，</text>
+    <text x="46" y="180" font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', Georgia, serif" font-size="38" font-weight="700" letter-spacing="1" fill="#f4f0e7">做成真正<tspan fill="#ff5a24">能用</tspan>的产品。</text>
+
+    <!-- Cobalt Accent Rule -->
+    <line x1="46" y1="206" x2="348" y2="206" stroke="#6b8fff" stroke-width="2" />
+
+    <!-- Identity & Positioning -->
+    <text x="46" y="236" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600" fill="#d2cbbd">王锦翔（王大大） · AI Native 开发者 · 河南大学网络工程专业本科生</text>
+    <text x="46" y="260" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" fill="#979185">Wang Jinxiang — Turning complex workflows into live, open-source, and verifiable systems.</text>
+
+    <!-- Bottom Pillar Strip -->
+    <text x="46" y="294" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#6b8fff">AI AGENTS &amp; MCP  /  SYSTEMS &amp; NATIVE APPS  /  FINANCIAL INTELLIGENCE  /  CS EDUCATION</text>
+    <text x="954" y="294" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#979185">WANGDADA8208.XYZ ↗</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="999" height="319" rx="14" fill="none" stroke="#35312a" stroke-width="1" />
+</svg>

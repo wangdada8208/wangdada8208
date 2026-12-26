@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-label="GitHub Telemetry and Language Composition">
+  <defs>
+    <clipPath id="bar-clip-light">
+      <rect x="556" y="58" width="410" height="11" rx="5.5" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="221" rx="14" fill="#fffdf8" stroke="#d6cfc1" stroke-width="1" />
+
+  <!-- Panel Divider -->
+  <line x1="520" y1="24" x2="520" y2="198" stroke="#e5dfd2" stroke-width="1" />
+
+  <!-- Left Panel: GitHub Activity -->
+  <text x="34" y="38" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#6e695f">01 / GITHUB ACTIVITY · PAST 12 MONTHS</text>
+
+  <!-- 2x2 Metric Grid -->
+  <line x1="34" y1="126" x2="486" y2="126" stroke="#e5dfd2" stroke-width="1" />
+  <line x1="258" y1="56" x2="258" y2="196" stroke="#e5dfd2" stroke-width="1" />
+
+  <!-- Metric 1: Contributions -->
+  <g transform="translate(34, 92)">
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#181714">2,520</text>
+    <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#6e695f">CONTRIBUTIONS (1Y)</text>
+  </g>
+
+  <!-- Metric 2: Commits -->
+  <g transform="translate(278, 92)">
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#181714">1,603</text>
+    <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#6e695f">COMMITS</text>
+  </g>
+
+  <!-- Metric 3: Pull Requests -->
+  <g transform="translate(34, 170)">
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#2147d9">793</text>
+    <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#6e695f">PULL REQUESTS</text>
+  </g>
+
+  <!-- Metric 4: Original Public Repos + Stars -->
+  <g transform="translate(278, 170)">
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#f24b12">25<tspan font-size="15" font-weight="700" fill="#6e695f">  ·  32 ★</tspan></text>
+    <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#6e695f">ORIGINAL PUBLIC REPOS</text>
+  </g>
+
+  <!-- Right Panel: Codebase Mix -->
+  <text x="556" y="38" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#6e695f">02 / CODEBASE MIX · ORIGINAL PUBLIC REPOS</text>
+
+  <rect x="556" y="58" width="410" height="11" rx="5.5" fill="#e7e1d4" />
+  <g clip-path="url(#bar-clip-light)">
+      <rect x="556.0" y="58" width="179.5" height="11" fill="#3178c6" />
+      <rect x="735.5" y="58" width="158.6" height="11" fill="#3572A5" />
+      <rect x="894.2" y="58" width="38.2" height="11" fill="#f1e05a" />
+      <rect x="932.4" y="58" width="14.6" height="11" fill="#F05138" />
+      <rect x="947.1" y="58" width="7.7" height="11" fill="#663399" />
+      <rect x="954.8" y="58" width="11.2" height="11" fill="#8c8578" />
+  </g>
+
+  <g transform="translate(556, 100)">
+      <circle cx="5" cy="-4" r="4.2" fill="#3178c6" />
+      <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181714">TypeScript</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6e695f">43.8%</text>
+    </g>
+    <g transform="translate(778, 100)">
+      <circle cx="5" cy="-4" r="4.2" fill="#3572A5" />
+      <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181714">Python</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6e695f">38.7%</text>
+    </g>
+    <g transform="translate(556, 128)">
+      <circle cx="5" cy="-4" r="4.2" fill="#f1e05a" />
+      <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181714">JavaScript</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6e695f">9.3%</text>
+    </g>
+    <g transform="translate(778, 128)">
+      <circle cx="5" cy="-4" r="4.2" fill="#F05138" />
+      <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181714">Swift</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6e695f">3.6%</text>
+    </g>
+    <g transform="translate(556, 156)">
+      <circle cx="5" cy="-4" r="4.2" fill="#663399" />
+      <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181714">CSS</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6e695f">1.9%</text>
+    </g>
+    <g transform="translate(778, 156)">
+      <circle cx="5" cy="-4" r="4.2" fill="#8c8578" />
+      <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181714">Other</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6e695f">2.7%</text>
+    </g>
+
+  <text x="556" y="196" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#6e695f">Forks excluded · Auto-synced 2026-12-26 UTC via GitHub Actions</text>
+</svg>
