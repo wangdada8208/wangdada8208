@@ -19,13 +19,13 @@
 
   <!-- Metric 1: Contributions -->
   <g transform="translate(34, 92)">
-    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#f4f0e7">2,520</text>
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#f4f0e7">2,521</text>
     <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#979185">CONTRIBUTIONS (1Y)</text>
   </g>
 
   <!-- Metric 2: Commits -->
   <g transform="translate(278, 92)">
-    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#f4f0e7">1,603</text>
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#f4f0e7">1,604</text>
     <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#979185">COMMITS</text>
   </g>
 
@@ -37,7 +37,7 @@
 
   <!-- Metric 4: Original Public Repos + Stars -->
   <g transform="translate(278, 170)">
-    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#ff5a24">25<tspan font-size="15" font-weight="700" fill="#979185">  ·  32 ★</tspan></text>
+    <text x="0" y="0" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#ff5a24">26<tspan font-size="15" font-weight="700" fill="#979185">  ·  32 ★</tspan></text>
     <text x="0" y="21" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#979185">ORIGINAL PUBLIC REPOS</text>
   </g>
 
@@ -48,7 +48,7 @@
   <g clip-path="url(#bar-clip-dark)">
       <rect x="556.0" y="58" width="179.5" height="11" fill="#3178c6" />
       <rect x="735.5" y="58" width="158.6" height="11" fill="#3572A5" />
-      <rect x="894.2" y="58" width="38.2" height="11" fill="#f1e05a" />
+      <rect x="894.1" y="58" width="38.4" height="11" fill="#f1e05a" />
       <rect x="932.4" y="58" width="14.6" height="11" fill="#F05138" />
       <rect x="947.1" y="58" width="7.7" height="11" fill="#663399" />
       <rect x="954.8" y="58" width="11.2" height="11" fill="#8c8578" />
@@ -67,7 +67,7 @@
     <g transform="translate(556, 128)">
       <circle cx="5" cy="-4" r="4.2" fill="#f1e05a" />
       <text x="16" y="0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#f4f0e7">JavaScript</text>
-      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#979185">9.3%</text>
+      <text x="188" y="0" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#979185">9.4%</text>
     </g>
     <g transform="translate(778, 128)">
       <circle cx="5" cy="-4" r="4.2" fill="#F05138" />
