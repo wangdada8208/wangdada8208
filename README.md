@@ -53,7 +53,7 @@ I turn complex workflows, research methods, and system problems into live, open-
       <p>Bilingual China &amp; global financial market intelligence clustered across 27 regulatory filings and wires, shipping a free remote Streamable HTTP MCP server, OpenAPI v1, and RSS feeds.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/wangdada8208/codex-cua-jev">codex-cua-jev</a></strong> &nbsp;·&nbsp; <code><!-- AUTO:CODEX_STARS_START -->★ 23<!-- AUTO:CODEX_STARS_END --></code><br />
+      <strong><a href="https://github.com/wangdada8208/codex-cua-jev">codex-cua-jev</a></strong> &nbsp;·&nbsp; <code><!-- AUTO:CODEX_STARS_START -->★ 24<!-- AUTO:CODEX_STARS_END --></code><br />
       <sub><code>JavaScript</code> <code>macOS</code> <code>MCP</code> <code>Computer Use</code></sub>
       <p>Bridges OpenAI Codex's native macOS Computer Use runtime to any MCP-compatible AI agent without login, with an optional TypeSafe Jev policy-gated autonomous loop.</p>
     </td>
@@ -182,6 +182,6 @@ I turn complex workflows, research methods, and system problems into live, open-
     Open to conversations on AI agents, MCP tooling, CS education, independent products, and engineering collaborations.<br />
     <a href="https://wangdada8208.xyz">wangdada8208.xyz</a> &nbsp;·&nbsp;
     <a href="mailto:wangdada8208@outlook.com">wangdada8208@outlook.com</a> &nbsp;·&nbsp;
-    Last synced: <!-- AUTO:UPDATED_START -->2026-12-30 UTC<!-- AUTO:UPDATED_END -->
+    Last synced: <!-- AUTO:UPDATED_START -->2026-12-31 UTC<!-- AUTO:UPDATED_END -->
   </samp>
 </p>
