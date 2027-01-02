@@ -2,7 +2,7 @@
   <rect x="0.5" y="0.5" width="999" height="189" rx="14" fill="#131210" stroke="#35312a" stroke-width="1" />
 
   <text x="30" y="32" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#979185">03 / LIVE NETWORK · ONE DOMAIN, REAL RUNNING SYSTEMS</text>
-  <text x="970" y="32" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#f0b429">7/8 ONLINE · VERIFIED 2027-01-01</text>
+  <text x="970" y="32" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#2ec47b">8/8 ONLINE · VERIFIED 2027-01-02</text>
 
   <g transform="translate(30, 50)">
     <rect x="0" y="0" width="226" height="58" rx="8" fill="#1b1a17" stroke="#35312a" stroke-width="1" />
@@ -15,8 +15,8 @@
   <g transform="translate(268, 50)">
     <rect x="0" y="0" width="226" height="58" rx="8" fill="#1b1a17" stroke="#35312a" stroke-width="1" />
     <text x="12" y="17" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#979185">01</text>
-    <circle cx="164" cy="13.5" r="3.2" fill="#f0b429" />
-    <text x="172" y="17" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#f0b429">CHECK</text>
+    <circle cx="164" cy="13.5" r="3.2" fill="#2ec47b" />
+    <text x="172" y="17" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#2ec47b">ONLINE</text>
     <text x="12" y="36" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#f4f0e7">FinHot Intelligence</text>
     <text x="12" y="50" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#979185">finhot.wangdada8208.xyz</text>
   </g>
